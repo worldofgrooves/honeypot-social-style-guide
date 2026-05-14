@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="The Honeypot Social brand style guide — visual identity, typography, color system, and component library." name="description"/>
+<meta content="Honeypot Social, Brand Style Guide, Visual Identity, Honeypot Social Agency" name="keywords"/>
+<meta content="#ECB200" name="theme-color"/>
+<meta content="Honeypot Social Brand Style Guide" property="og:title"/>
+<meta content="Visual identity guidelines, typography, color system, and components." property="og:description"/>
+<meta content="website" property="og:type"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23ECB200'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' font-family='Montserrat,sans-serif' font-weight='800' fill='%23242323'%3EH%3C/text%3E%3C/svg%3E" rel="icon" type="image/svg+xml"/>
+<title>Honeypot Social — Brand Style Guide</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Noto+Serif:wght@400;700&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "pure-black": "#000000",
+                        "surface-container": "#eeeeee",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "outline-variant": "#d3c5ac",
+                        "surface-container-low": "#f3f3f4",
+                        "secondary": "#605e5e",
+                        "tertiary": "#5e5e5e",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#261a00",
+                        "error": "#ba1a1a",
+                        "background": "#f9f9f9",
+                        "primary-container": "#ecb200",
+                        "inverse-primary": "#f9bd19",
+                        "secondary-container": "#e6e1e1",
+                        "tertiary-container": "#bbbbbb",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "error-container": "#ffdad6",
+                        "honey-gold": "#ECB200",
+                        "on-secondary-fixed-variant": "#484646",
+                        "on-surface-variant": "#4f4633",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "primary-fixed": "#ffdf9e",
+                        "inverse-surface": "#2f3131",
+                        "secondary-fixed-dim": "#c9c6c5",
+                        "on-primary-container": "#604700",
+                        "surface-bright": "#f9f9f9",
+                        "tertiary-fixed": "#e2e2e2",
+                        "secondary-fixed": "#e6e1e1",
+                        "charcoal": "#242323",
+                        "surface-dim": "#dadada",
+                        "primary-fixed-dim": "#f9bd19",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#1a1c1c",
+                        "on-surface": "#1a1c1c",
+                        "surface-variant": "#e2e2e2",
+                        "on-primary-fixed-variant": "#5b4300",
+                        "on-tertiary-container": "#4b4b4b",
+                        "surface": "#f9f9f9",
+                        "outline": "#817660",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#666464",
+                        "inverse-on-surface": "#f0f1f1",
+                        "on-primary": "#ffffff",
+                        "primary": "#795900",
+                        "surface-tint": "#795900",
+                        "surface-container-high": "#e8e8e8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "base": "8px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "max-width": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Montserrat"],
+                        "body-md": ["Noto Serif"],
+                        "headline-md": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "label-md": ["Work Sans"],
+                        "label-sm": ["Work Sans"],
+                        "body-lg": ["Noto Serif"],
+                        "headline-lg-mobile": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        .bento-item {
+            border-radius: 0.25rem;
+            overflow: hidden;
+            border: 1px solid #EEEEEE;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-pure-black border-b border-surface-container dark:border-charcoal sticky top-0 z-50 transition-transform active:scale-95 duration-200">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-max-width mx-auto">
+<div class="flex items-center gap-base">
+<span class="font-headline-md text-headline-md font-bold text-pure-black dark:text-honey-gold">Honeypot Social</span>
+</div>
+<div class="hidden md:flex gap-8">
+<a class="font-label-md text-label-md text-honey-gold border-b-2 border-honey-gold pb-1 transition-colors duration-200" href="#">Brand</a>
+<a class="font-label-md text-label-md text-secondary dark:text-tertiary-fixed-dim hover:text-honey-gold transition-colors duration-200" href="#">Palette</a>
+<a class="font-label-md text-label-md text-secondary dark:text-tertiary-fixed-dim hover:text-honey-gold transition-colors duration-200" href="#">Typography</a>
+<a class="font-label-md text-label-md text-secondary dark:text-tertiary-fixed-dim hover:text-honey-gold transition-colors duration-200" href="#">Usage</a>
+<a class="font-label-md text-label-md text-secondary dark:text-tertiary-fixed-dim hover:text-honey-gold transition-colors duration-200" href="#">Imagery</a>
+</div>
+<button class="bg-honey-gold text-pure-black px-6 py-2 font-label-md text-label-md rounded-lg font-bold hover:opacity-90 transition-all">Download Kit</button>
+</div>
+</nav>
+<!-- SideNavBar -->
+<aside class="h-full w-64 fixed left-0 top-0 hidden lg:flex flex-col bg-surface-container-low dark:bg-charcoal border-r border-outline-variant z-40 p-gutter pt-24 gap-base">
+<div class="mb-8 px-2">
+<h2 class="font-headline-md text-headline-md font-bold text-pure-black dark:text-honey-gold">Brand Portal</h2>
+<p class="text-on-surface-variant font-label-sm text-label-sm">V1.0 Guidelines</p>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 p-3 bg-honey-gold text-pure-black rounded-lg font-bold transition-all duration-200 ease-in-out" href="#hero">
+<span class="material-symbols-outlined">info</span>
+<span class="font-label-md text-label-md">Overview</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-on-surface-variant dark:text-tertiary-fixed-dim hover:bg-honey-gold/10 hover:text-honey-gold rounded-lg transition-all duration-200 ease-in-out" href="#palette">
+<span class="material-symbols-outlined">palette</span>
+<span class="font-label-md text-label-md">Color Palette</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-on-surface-variant dark:text-tertiary-fixed-dim hover:bg-honey-gold/10 hover:text-honey-gold rounded-lg transition-all duration-200 ease-in-out" href="#typography">
+<span class="material-symbols-outlined">text_fields</span>
+<span class="font-label-md text-label-md">Typography</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-on-surface-variant dark:text-tertiary-fixed-dim hover:bg-honey-gold/10 hover:text-honey-gold rounded-lg transition-all duration-200 ease-in-out" href="#logo">
+<span class="material-symbols-outlined">category</span>
+<span class="font-label-md text-label-md">Iconography</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-on-surface-variant dark:text-tertiary-fixed-dim hover:bg-honey-gold/10 hover:text-honey-gold rounded-lg transition-all duration-200 ease-in-out" href="#imagery">
+<span class="material-symbols-outlined">photo_camera</span>
+<span class="font-label-md text-label-md">Photography</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-on-surface-variant dark:text-tertiary-fixed-dim hover:bg-honey-gold/10 hover:text-honey-gold rounded-lg transition-all duration-200 ease-in-out" href="#components">
+<span class="material-symbols-outlined">extension</span>
+<span class="font-label-md text-label-md">Components</span>
+</a>
+</nav>
+<div class="mt-auto p-4 border-t border-outline-variant/30 text-center">
+<button class="w-full py-2 bg-charcoal text-white rounded font-label-md text-label-md hover:bg-pure-black transition-colors">Get Support</button>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="lg:ml-64 transition-all">
+<!-- Hero Section -->
+<section class="relative min-h-[70vh] flex items-center px-margin-mobile md:px-margin-desktop py-20 bg-surface-container-lowest overflow-hidden" id="hero">
+<div class="max-w-max-width mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10">
+<div class="space-y-6">
+<img alt="Honeypot Social Logo" class="h-20 w-auto mb-8" src="https://lh3.googleusercontent.com/aida/ADBb0uh3QX4l40g0iXxmZmklt_nU_Q-vLj0eelbejl4G1edYC2HgfTLUHyWejuIyq0yHvq8ypBd4u0LklT6b5FZAowdq5HAKdKTbA7obMPca7aFWvJzlIt2nVcBYqfxDyX51DyslvHAnrlPsCs7MJk3kb1kG2W-d88fHYbz1FPLftf1JBTUdK-IrdLj6a2cIvA-pTexk9396h6NuRLgDVRi1nwPSanKwsQOjYvW4H_oAIoLj1eNqCU3mOHea-O6o"/>
+<h1 class="font-display-lg text-display-lg text-pure-black leading-tight">Create <span class="text-honey-gold underline decoration-4 underline-offset-8">Buzz.</span></h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-xl">
+                        Intentional social media marketing services &amp; strategy. Welcome to the brand portal—your definitive source for the visual and verbal soul of Honeypot Social.
+                    </p>
+<div class="flex gap-4 pt-4">
+<button class="bg-honey-gold text-pure-black px-8 py-3 font-label-md text-label-md font-bold rounded shadow-md hover:shadow-lg transition-shadow">Explore Guidelines</button>
+<button class="border border-charcoal text-charcoal px-8 py-3 font-label-md text-label-md font-bold rounded hover:bg-charcoal hover:text-white transition-colors">Style Guide PDF</button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-honey-gold/10 rounded-full blur-3xl"></div>
+<div class="relative rounded-lg overflow-hidden border-8 border-white shadow-2xl rotate-2">
+<img alt="Brand Context" class="w-full h-auto object-cover" data-alt="A professional woman in a grey checkered blazer looking thoughtfully to the side against a warm background with a honey bee motif. The lighting is soft and natural, emphasizing an editorial and sophisticated brand aesthetic. The overall mood is vibrant and ambitious." src="https://lh3.googleusercontent.com/aida/ADBb0ugoL6qAp5rY14r-MoIbDw7QdioBZ-6sPyDF5tBhqhmG1Ey4LHt3-Yyw_BFyh-vXqmUtf6Nb87_yyklS9kOro1rEM6Jj2mM6aH2kx5vahPSnpsPYV7uTPzX6kZtYF2sSEEB1gzcDsLZoeR2eUB7lR_oixX6kAH1FHlvY48IjBu2mBROS4UTsnZjCQAnCUx1x16GO-VObO2tuLu4beINYohaMu1EBnb_W2Ej9GKhdV_Wz31xjBjyT2j72W8gE"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Brand Identity Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-24 bg-white" id="identity">
+<div class="max-w-max-width mx-auto">
+<div class="flex flex-col md:flex-row gap-16 items-center">
+<div class="md:w-1/2">
+<span class="text-honey-gold font-label-md text-label-md tracking-widest uppercase mb-4 block">Our DNA</span>
+<h2 class="font-headline-lg text-headline-lg text-pure-black mb-8">Vibrant, Editorial, &amp; Unapologetically Social.</h2>
+<div class="space-y-6 text-secondary font-body-md text-body-md">
+<p>The Honeypot Social personality is "Buzzworthy"—mixing high-impact, bold social media energy with the structured feel of a premium publication.</p>
+<div class="grid grid-cols-2 gap-8 pt-6">
+<div class="border-l-4 border-honey-gold pl-4">
+<h4 class="font-bold text-pure-black">Sweet but Sharp</h4>
+<p class="text-sm">Warm interaction meets professional curation.</p>
+</div>
+<div class="border-l-4 border-honey-gold pl-4">
+<h4 class="font-bold text-pure-black">Candidly Curation</h4>
+<p class="text-sm">Authentic moments captured with high-end finesse.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 bento-grid w-full h-[400px]">
+<div class="col-span-12 row-span-2 bento-item bg-surface-container relative">
+<img alt="Team Collaboration" class="w-full h-full object-cover" data-alt="A diverse group of women sitting in a stylishly minimalist office lounge, engaged in a collaborative meeting. The lighting is bright and clean with a modern editorial feel. The colors are muted neutrals with pops of honey gold and black accents. The atmosphere is productive and high-energy." src="https://lh3.googleusercontent.com/aida/ADBb0uh5lkG2AxPKUuHjdNWMxG-FrT-dhOLe3jt6up3VXfNv8yfGatN5F5Rw5mWmn_wLGAosCXBW95BSuKDVTaDHdf6ZB3Y8okJpljZsRRlcZPVyB3KBkqSp0q5csxXu5KxdR40F_mhfMuI7xz8uWb79qdkQ0ZLtCv7OgLimmKBSjvRcaRoQ-S1DZyFsbupoqWQynyZoh2fvlOQyA9smMvJ_FYn7c0WRIvbTDHJbIsEpBMVCTBOGqwV0P53z056P"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Color Palette Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-24 bg-background" id="palette">
+<div class="max-w-max-width mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-pure-black mb-4">The Golden Standard</h2>
+<p class="text-secondary max-w-2xl mx-auto">Our palette is rooted in the warmth of honey and the authority of charcoal.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Primary Gold -->
+<div class="group">
+<div class="h-48 bg-honey-gold rounded-lg shadow-sm mb-4 border border-outline-variant/20 transition-transform group-hover:-translate-y-2"></div>
+<h4 class="font-headline-md text-headline-md font-bold mb-2">Honey Gold</h4>
+<div class="flex flex-col gap-1 text-label-sm text-secondary">
+<span class="font-mono">HEX: #ECB200</span>
+<span class="font-mono">RGB: 236, 178, 0</span>
+</div>
+</div>
+<!-- Charcoal -->
+<div class="group">
+<div class="h-48 bg-charcoal rounded-lg shadow-sm mb-4 border border-outline-variant/20 transition-transform group-hover:-translate-y-2"></div>
+<h4 class="font-headline-md text-headline-md font-bold mb-2">Charcoal</h4>
+<div class="flex flex-col gap-1 text-label-sm text-secondary">
+<span class="font-mono">HEX: #242323</span>
+<span class="font-mono">RGB: 36, 35, 35</span>
+</div>
+</div>
+<!-- Pure Black -->
+<div class="group">
+<div class="h-48 bg-pure-black rounded-lg shadow-sm mb-4 border border-outline-variant/20 transition-transform group-hover:-translate-y-2"></div>
+<h4 class="font-headline-md text-headline-md font-bold mb-2">Pure Black</h4>
+<div class="flex flex-col gap-1 text-label-sm text-secondary">
+<span class="font-mono">HEX: #000000</span>
+<span class="font-mono">RGB: 0, 0, 0</span>
+</div>
+</div>
+<!-- Surface Light -->
+<div class="group">
+<div class="h-48 bg-white rounded-lg shadow-sm mb-4 border border-surface-container transition-transform group-hover:-translate-y-2"></div>
+<h4 class="font-headline-md text-headline-md font-bold mb-2">Pure White</h4>
+<div class="flex flex-col gap-1 text-label-sm text-secondary">
+<span class="font-mono">HEX: #FFFFFF</span>
+<span class="font-mono">RGB: 255, 255, 255</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Typography Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-24 bg-white border-y border-surface-container" id="typography">
+<div class="max-w-max-width mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-pure-black mb-6">Type Pairing</h2>
+<p class="text-secondary mb-12">Our typography reflects our editorial heritage. Bold, confident headlines paired with approachable, modern body copy.</p>
+<div class="space-y-12">
+<div>
+<span class="text-label-sm text-honey-gold mb-2 block font-bold uppercase tracking-widest">Headlines / Montserrat</span>
+<h3 class="font-headline-lg text-headline-lg text-pure-black mb-2 leading-tight">The quick brown bee jumps over the lazy dog.</h3>
+<p class="text-label-md text-secondary">700 Bold / Tight Tracking</p>
+</div>
+<div class="pt-8 border-t border-surface-container">
+<span class="text-label-sm text-honey-gold mb-2 block font-bold uppercase tracking-widest">Body / Noto Serif</span>
+<p class="font-body-lg text-body-lg text-on-background leading-relaxed">Balancing motherhood and running a business isn’t about perfect balance, it’s about flexibility, systems, and presence. As an agency owner and mom of two, I’ve learned how leadership, structure, and mindset shifts make it possible to grow a company.</p>
+<p class="text-label-md text-secondary mt-4">400 Regular / Open Leading</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-12 flex flex-col justify-center">
+<h4 class="font-label-md text-label-md text-pure-black mb-8 border-b-2 border-honey-gold inline-block pb-1">Type Scale (Desktop)</h4>
+<div class="space-y-6">
+<div class="flex items-end gap-4">
+<span class="font-display-lg text-display-lg text-pure-black">Aa</span>
+<span class="text-label-sm mb-2 text-secondary">Display Large / 64px</span>
+</div>
+<div class="flex items-end gap-4">
+<span class="font-headline-lg text-headline-lg text-pure-black">Aa</span>
+<span class="text-label-sm mb-2 text-secondary">Headline Large / 40px</span>
+</div>
+<div class="flex items-end gap-4">
+<span class="font-headline-md text-headline-md text-pure-black">Aa</span>
+<span class="text-label-sm mb-2 text-secondary">Headline Medium / 24px</span>
+</div>
+<div class="flex items-end gap-4">
+<span class="font-body-lg text-body-lg text-pure-black">Aa</span>
+<span class="text-label-sm mb-2 text-secondary">Body Large / 18px</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Logo Usage Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-24 bg-background" id="logo">
+<div class="max-w-max-width mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-pure-black mb-4">Logo Integrity</h2>
+<p class="text-secondary">Consistency is the honey that keeps our brand sweet.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-white p-12 rounded-lg border border-surface-container flex flex-col items-center">
+<div class="h-40 flex items-center justify-center mb-8">
+<img alt="Main Logo" class="h-16" src="https://lh3.googleusercontent.com/aida/ADBb0uh3QX4l40g0iXxmZmklt_nU_Q-vLj0eelbejl4G1edYC2HgfTLUHyWejuIyq0yHvq8ypBd4u0LklT6b5FZAowdq5HAKdKTbA7obMPca7aFWvJzlIt2nVcBYqfxDyX51DyslvHAnrlPsCs7MJk3kb1kG2W-d88fHYbz1FPLftf1JBTUdK-IrdLj6a2cIvA-pTexk9396h6NuRLgDVRi1nwPSanKwsQOjYvW4H_oAIoLj1eNqCU3mOHea-O6o"/>
+</div>
+<h4 class="font-bold mb-2">Primary Horizontal</h4>
+<p class="text-label-sm text-secondary text-center">Use this version on all primary brand communications. Maintain at least 50% logo height of clear space around it.</p>
+</div>
+<div class="bg-pure-black p-12 rounded-lg border border-charcoal flex flex-col items-center text-white">
+<div class="h-40 flex items-center justify-center mb-8">
+<img alt="Reversed Logo" class="h-16 invert" src="https://lh3.googleusercontent.com/aida/ADBb0uh3QX4l40g0iXxmZmklt_nU_Q-vLj0eelbejl4G1edYC2HgfTLUHyWejuIyq0yHvq8ypBd4u0LklT6b5FZAowdq5HAKdKTbA7obMPca7aFWvJzlIt2nVcBYqfxDyX51DyslvHAnrlPsCs7MJk3kb1kG2W-d88fHYbz1FPLftf1JBTUdK-IrdLj6a2cIvA-pTexk9396h6NuRLgDVRi1nwPSanKwsQOjYvW4H_oAIoLj1eNqCU3mOHea-O6o"/>
+</div>
+<h4 class="font-bold mb-2">Reversed Variant</h4>
+<p class="text-label-sm text-tertiary-fixed-dim text-center">Use on dark backgrounds. Ensure high contrast and never use colors other than Honey Gold or White for reversed states.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Photography Style Grid -->
+<section class="px-margin-mobile md:px-margin-desktop py-24 bg-white" id="imagery">
+<div class="max-w-max-width mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-pure-black">Photography Ethos</h2>
+<p class="text-secondary">Authentic moments, high-key lighting, and professional warmth.</p>
+</div>
+<button class="font-label-md text-label-md text-honey-gold flex items-center gap-2 font-bold group">
+                        View Image Library
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-12 grid-rows-2 gap-6 h-[800px]">
+<div class="col-span-8 row-span-1 bento-item bg-surface-container relative group">
+<img alt="Video Content Focus" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A close-up shot of hands holding a smartphone, capturing high-quality video content in a bright, sun-drenched outdoor park setting. The depth of field is shallow, focusing on the phone screen which displays people walking. The mood is creative, modern, and energetic." src="https://lh3.googleusercontent.com/aida/ADBb0uirinHn9OOJZd-pdDwNNHTdBheBzUmEHzgMKZA0BU2mdISepH25q4bpcZTmVGFs-a4VWIokdfE4VtUpPenrmYrq_XSEcrYZ2FLYAqm6H2SblZr2cIgG6cuu6LgtQzIgUa8RUl0ztU2fwBoQwr9q-bEXSmQx1mv0lLXiZyy1UTrWJLo4GFw5l5d_354ea0HXGdsC4QvmXVKVSEXf_0jazs6J9uurvZl8dg5R3VdsK9DPB4650yIAZlo7j-8x"/>
+<div class="absolute inset-0 bg-pure-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-label-md bg-charcoal/80 px-4 py-2 rounded">Content Creation Style</span>
+</div>
+</div>
+<div class="col-span-4 row-span-1 bento-item bg-surface-container relative group">
+<img alt="Strategy Sessions" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A high-contrast, black and white image of a creative workspace. A professional woman is working at a large monitor displaying social media analytics, with an arched architectural detail in the background. The style is sharp, editorial, and sophisticated." src="https://lh3.googleusercontent.com/aida/ADBb0ui4oPv4PgsdtMloHbkElQVBvR_1DqerNX-nkOmeju7WGEoiD9vsYgEJsO1XXShcXvJZ4Wk-bYD69jXHsaKUZT88M-89nNUiKRrjA4vOBY_UdnJBP2XECRJrXsnymfnydK7S9kmDXAI2WRai0pK6-o3JvWW2BEi1i_EvtZOrNGHP1sJBXguMqG16z6FThC-5nQGEFmSaS4-fkIKbKj2jNjjYJnZ6ju1WlbVACW8BaUObNZwrEWDzIzBnzp75"/>
+</div>
+<div class="col-span-4 row-span-1 bento-item bg-surface-container relative group">
+<img alt="Social Impact" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Hands holding a smartphone in a bright outdoor setting, filming friends in the distance. The lighting is crisp and the composition highlights modern social connection and lifestyle branding. The palette is airy and professional." src="https://lh3.googleusercontent.com/aida/ADBb0ujvw6wf5Tpo4E2_Z7DgRTc2kttYbdNZLNJmwqnd6uDg7tJQjHQMQgu6b-zbzfc3dxGt020vM3bTrSP5TDGFTpyPK3LplefewpY41Mv06_NjyeNFYWH2tDNofN0pXGSCrY0IX4eryoQxK8GXkvtSD32kPikXC5IbZLpy9WaRvLnkytUyH4wJVTLMUfGFrSdItHhIFf_tTGR3PfRLXH1LFedIqV2thZrmhBVBrNfTLmh6ckriP7_jCAEfF7wo"/>
+</div>
+<div class="col-span-8 row-span-1 bento-item bg-surface-container relative group">
+<img alt="Management Team" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A candid shot of the Honeypot Social management team during a strategy meeting. The scene is bright and airy with modern office furniture. They are looking at tablets and laptops, expressing focused but warm engagement. The visual style is premium editorial." src="https://lh3.googleusercontent.com/aida/ADBb0uh5lkG2AxPKUuHjdNWMxG-FrT-dhOLe3jt6up3VXfNv8yfGatN5F5Rw5mWmn_wLGAosCXBW95BSuKDVTaDHdf6ZB3Y8okJpljZsRRlcZPVyB3KBkqSp0q5csxXu5KxdR40F_mhfMuI7xz8uWb79qdkQ0ZLtCv7OgLimmKBSjvRcaRoQ-S1DZyFsbupoqWQynyZoh2fvlOQyA9smMvJ_FYn7c0WRIvbTDHJbIsEpBMVCTBOGqwV0P53z056P"/>
+</div>
+</div>
+</div>
+</section>
+<!-- UI Components Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-24 bg-background" id="components">
+<div class="max-w-max-width mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-pure-black mb-16">UI Component System</h2>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+<!-- Buttons Column -->
+<div class="space-y-8">
+<h4 class="font-label-sm text-label-sm font-bold uppercase tracking-widest text-honey-gold border-b border-outline-variant pb-2">Buttons</h4>
+<div class="space-y-4">
+<button class="w-full bg-honey-gold text-pure-black font-label-md py-4 rounded-lg font-bold transition-all active:scale-95">Primary Button</button>
+<button class="w-full border border-charcoal text-charcoal font-label-md py-4 rounded-lg font-bold hover:bg-charcoal hover:text-white transition-all active:scale-95">Secondary Outline</button>
+<button class="w-full text-charcoal font-label-md py-4 rounded-lg font-bold flex items-center justify-center gap-2 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">download</span>
+                                Download Asset
+                            </button>
+</div>
+</div>
+<!-- Input Fields Column -->
+<div class="space-y-8">
+<h4 class="font-label-sm text-label-sm font-bold uppercase tracking-widest text-honey-gold border-b border-outline-variant pb-2">Inputs</h4>
+<div class="space-y-6">
+<div>
+<label class="block font-label-sm text-label-sm text-secondary mb-2">Project Name</label>
+<input class="w-full border border-surface-container px-4 py-3 rounded focus:ring-honey-gold focus:border-honey-gold transition-all" placeholder="e.g. Social Campaign Q4" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-secondary mb-2">Strategy Type</label>
+<select class="w-full border border-surface-container px-4 py-3 rounded focus:ring-honey-gold focus:border-honey-gold transition-all">
+<option>Audience Growth</option>
+<option>Brand Awareness</option>
+</select>
+</div>
+</div>
+</div>
+<!-- Cards Column -->
+<div class="space-y-8">
+<h4 class="font-label-sm text-label-sm font-bold uppercase tracking-widest text-honey-gold border-b border-outline-variant pb-2">Cards</h4>
+<div class="bg-white rounded-lg border border-surface-container overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="h-32 bg-honey-gold flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl text-pure-black">auto_awesome</span>
+</div>
+<div class="p-6">
+<h5 class="font-headline-md text-headline-md mb-2">Social Strategy</h5>
+<p class="text-body-md text-secondary mb-4">Detailed content calendars and competitor analysis to win.</p>
+<a class="text-honey-gold font-bold font-label-md" href="#">Learn more →</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-pure-black text-honey-gold py-12 px-margin-mobile md:px-margin-desktop">
+<div class="max-w-max-width mx-auto flex flex-col md:flex-row justify-between items-center gap-gutter">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="text-honey-gold font-headline-md font-bold">Honeypot Social</span>
+<p class="text-tertiary-fixed-dim font-label-sm text-label-sm opacity-80">© 2026 Honeypot Social Agency. All rights reserved.</p>
+<p class="text-tertiary-fixed-dim font-label-sm text-label-sm opacity-60" style="margin-top:6px">Made by <a href="https://madebyplume.com" class="hover:text-honey-gold transition-colors underline" style="color:inherit">Plume</a></p>
+</div>
+<div class="flex gap-8">
+<a class="text-tertiary-fixed-dim hover:text-white font-label-sm text-label-sm transition-colors" href="#">Privacy Policy</a>
+<a class="text-tertiary-fixed-dim hover:text-white font-label-sm text-label-sm transition-colors" href="#">Terms of Service</a>
+<a class="text-tertiary-fixed-dim hover:text-white font-label-sm text-label-sm transition-colors" href="#">Press Kit</a>
+<a class="text-tertiary-fixed-dim hover:text-white font-label-sm text-label-sm transition-colors" href="#">Contact</a>
+</div>
+<div class="flex gap-4">
+<a class="h-10 w-10 flex items-center justify-center bg-charcoal rounded-full hover:bg-honey-gold hover:text-pure-black transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+</div>
+</div>
+</footer>
+</main>
+<!-- FAB for Support (Contextual) -->
+<div class="fixed bottom-8 right-8 z-50 lg:hidden">
+<button class="h-14 w-14 bg-honey-gold text-pure-black rounded-full shadow-lg flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined">help</span>
+</button>
+</div>
+</body></html>
